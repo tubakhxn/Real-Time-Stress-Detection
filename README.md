@@ -38,4 +38,5 @@ This project is a real-time stress detection application that uses your webcam a
 - See requirements.txt for Python packages
 
 ---
-Made with ❤️ by tubahxn
+Made with ❤️ by tubakhxn
+
